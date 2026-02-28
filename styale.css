@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.bg{
+    background-image: url("077.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+  
+
+}
+
+/* HEADER */
+header {
+    background: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.logo {
+    color: #1E90FF;
+}
+
+.btn {
+    background: #FF6B6B;
+    color: #fff;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    color: white;
+    padding: 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-img img {
+    width: 350px;
+}
+
+/* SERVICES */
+.services {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.service-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.service-box img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+    background: #39c0ed;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.contact-box img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #fff;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+} 
